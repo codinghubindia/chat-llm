@@ -1,0 +1,19 @@
+python --version
+py -0p
+
+https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+
+
+py -3.12 -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+
+python --version
+
+python -m pip install --upgrade pip
+
+python -m pip install -r requirements.txt
+
+
+python download_model.py
+python -m streamlit run app.py
